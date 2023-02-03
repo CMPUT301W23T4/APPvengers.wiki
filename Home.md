@@ -4,7 +4,7 @@
 
 Derek-Frevel - Derek Frevel - dfrevel
 
-[GitHub Username] - [name] - [CCID]
+akxsh - Akash Sharma - akash5
 
 [GitHub Username] - [name] - [CCID]
 
