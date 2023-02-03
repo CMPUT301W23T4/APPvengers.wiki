@@ -2,15 +2,15 @@
 
 ## Team Members:
 
-Derek Frevel - dfrevel - Derek-Frevel
+Derek-Frevel - Derek Frevel - dfrevel
 
-[name] - [CCID] - [GitHub Username]
+[GitHub Username] - [name] - [CCID]
 
-[name] - [CCID] - [GitHub Username]
+[GitHub Username] - [name] - [CCID]
 
-[name] - [CCID] - [GitHub Username]
+[GitHub Username] - [name] - [CCID]
 
-[name] - [CCID] - [GitHub Username]
+[GitHub Username] - [name] - [CCID]
 
 ## Project Part 2 Deliverables
 
