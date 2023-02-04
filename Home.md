@@ -10,7 +10,7 @@ charvidhamija - Charvi Dhamija - cdhamija
 
 thienhuynhhh - Ba Thien Huynh - bth
 
-[GitHub Username] - [name] - [CCID]
+banana - Leo Xie - wangshu
 
 ## Project Part 2 Deliverables
 
