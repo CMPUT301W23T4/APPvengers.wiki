@@ -8,7 +8,7 @@ akxsh - Akash Sharma - akash5
 
 charvidhamija - Charvi Dhamija - cdhamija
 
-[GitHub Username] - [name] - [CCID]
+thienhuynhhh - Ba Thien Huynh - bth
 
 [GitHub Username] - [name] - [CCID]
 
