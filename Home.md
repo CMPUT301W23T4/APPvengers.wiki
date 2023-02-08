@@ -1,5 +1,6 @@
 # _**Welcome to APPvengers Wiki!**_
-![https://drive.google.com/file/d/1973D4PDYwouv41qZN6eFdVcEzTISKRUL/view?usp=sharing](https://drive.google.com/file/d/1973D4PDYwouv41qZN6eFdVcEzTISKRUL/view?usp=sharing)
+![Minimalist Illustration Real Estate Logo](https://user-images.githubusercontent.com/64134506/217507875-67f7b5dc-7e60-45e1-a5ae-82e3360fb35b.png)
+
 ## **Team Members**
 
 Derek-Frevel - Derek Frevel - dfrevel
