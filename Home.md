@@ -24,7 +24,7 @@
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T4/projects/3/views/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T4/APPvengers/wiki/User-Interface-Mockups-and-Storyboard-Sequence)
 * [Object-Oriented Analysis using CRC cards](https://github.com/CMPUT301W23T4/APPvengers/wiki/CRC-Cards)
-* Working Distributions
+* Work Distribution
 ## Project Part 3
 ## Project Part 4
 
