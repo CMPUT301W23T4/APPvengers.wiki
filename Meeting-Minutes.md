@@ -1,1 +1,0 @@
-The following Meeting minutes include attendance, takeaways, and questions. 
