@@ -1,6 +1,7 @@
 # Meeting#1: January 30, 2023
 ## Mode of Meeting
 Discord
+
 ## Attendance
 - [x] Akash Sharma
 - [x] Ba Thien Huynh
@@ -18,7 +19,9 @@ None
 |Charvi	        | Email professor about group member dropping the course| 
 
 # Meeting#2: February 1, 2023
-## Mode of Meeting: In-Person During Lab
+## Mode of Meeting
+In-Person During Lab
+
 ## Attendance
 - [x] Akash Sharma
 - [x] Ba Thien Huynh
