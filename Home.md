@@ -21,7 +21,9 @@
 ## Project Part 1
 * [Teams](https://github.com/CMPUT301W23T4/APPvengers/blob/main/doc/team.txt)
 ## Project Part 2
+* Product Backlog
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T4/APPvengers/wiki/User-Interface-Mockups-and-Storyboard-Sequence)
+* Object-Oriented Analysis using CRC cards
 ## Project Part 3
 ## Project Part 4
 
