@@ -1,9 +1,9 @@
 # _**Welcome to APPvengers Wiki!**_
-![QRCityLogo](https://user-images.githubusercontent.com/116331877/218443973-92d2f3f4-6ab2-47f6-99b5-607cf89017c5.jpg)
+![QRCityLogo](https://user-images.githubusercontent.com/116331877/218446387-5566a37e-499a-4608-96be-d19df3c50ea1.jpg)
 
-# **Team Members**
-
+# *Team Members*
 |  Username	|   Name	|   CCID    |
+|:-------------:|:-------------:|:---------:|
 |Derek-Frevel	| Derek Frevel	|  dfrevel  |
 |akxsh	        | Akash Sharma	|  akash5   |
 |charvidhamija	| Charvi Dhamija|  cdhamija |
@@ -21,3 +21,4 @@ N/A
 ## **Project Part 4 Deliverables**
 
 N/A
+
