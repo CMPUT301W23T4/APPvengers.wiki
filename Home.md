@@ -1,13 +1,6 @@
 # **Welcome to APPvengers Wiki!**
 ![QRCityLogo](https://user-images.githubusercontent.com/116331877/218446387-5566a37e-499a-4608-96be-d19df3c50ea1.jpg)
 
-# **Meeting Minutes**
-* [Minutes January 30, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting1-january-30-2023)
-* [Minutes February 1, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting2-february-1-2023)
-* [Minutes February 6, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting2-february-6-2023)
-* [Minutes February 8, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting4-february-8-2023)
-
-
 # **Team Members**
 |GitHub Username|   Name	|   CCID    |
 |:-------------:|:-------------:|:---------:|
@@ -16,6 +9,13 @@
 |charvidhamija	| Charvi Dhamija|  cdhamija |
 |thienhuynhhh	| Ba Thien Huynh|  bth      |
 |banana	        | Leo Xie	|  wangshu  |
+
+# **Meeting Minutes**
+* [Minutes January 30, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting1-january-30-2023)
+* [Minutes February 1, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting2-february-1-2023)
+* [Minutes February 6, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting2-february-6-2023)
+* [Minutes February 8, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting4-february-8-2023)
+
 
 # **Project Deliverables**
 ## Project Part 1
