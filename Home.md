@@ -18,12 +18,12 @@
 |banana	        | Leo Xie	|  wangshu  |
 
 # **Project Deliverables**
-## Project 1
+## Project Part 1
 * [Teams](https://github.com/CMPUT301W23T4/APPvengers/blob/main/doc/team.txt)
-## Project 2
+## Project Part 2
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T4/APPvengers/wiki/User-Interface-Mockups-and-Storyboard-Sequence)
-## Project 3
-## Project 4
+## Project Part 3
+## Project Part 4
 
 
 
