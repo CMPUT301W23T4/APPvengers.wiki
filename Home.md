@@ -21,6 +21,7 @@
 ## Project 1
 * [Teams](https://github.com/CMPUT301W23T4/APPvengers/blob/main/doc/team.txt)
 ## Project 2
+* [User Interface Mockups & Storyboard Sequences](https://github.com/CMPUT301W23T4/APPvengers/wiki/User-Interface-Mockups-&-Storyboard-Sequence)
 ## Project 3
 ## Project 4
 
