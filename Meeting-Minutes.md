@@ -62,6 +62,29 @@ Discord
 |Derek        | Work on Product backlog|  
 |Leo	        | Work on CRC cards| 
 
+# Meeting#4: February 8, 2023
+## Mode of Meeting
+In-Person During Lab
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Charvi Dhamija
+- [x] Derek Frevel
+- [x] Leo Xie
+
+## Tasks Finished
+- Received feedback from each other and TA on the work assigned
+
+## Takeaways
+|Who            |   What  	        |  
+|:-------------:|:---------------------:|
+|Akash 	| Work on User Interface for the App	| 
+|Thien	        | Work on Storyboard| 
+|Charvi	        | Work on logo, wikipage, major dialog|
+|Derek        | Work on Product backlog|  
+|Leo	        | Work on CRC cards|
+
 
 
 
