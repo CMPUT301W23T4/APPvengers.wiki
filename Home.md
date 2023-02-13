@@ -19,7 +19,7 @@
 
 # **Project Deliverables**
 ## Project 1
-* [teams](https://github.com/CMPUT301W23T4/APPvengers/blob/main/doc/team.txt)
+* [Teams](https://github.com/CMPUT301W23T4/APPvengers/blob/main/doc/team.txt)
 ## Project 2
 ## Project 3
 ## Project 4
