@@ -2,6 +2,7 @@
 ![QRCityLogo](https://user-images.githubusercontent.com/116331877/218446387-5566a37e-499a-4608-96be-d19df3c50ea1.jpg)
 
 # **Meeting Minutes**
+* Minutes January 30, 2023
 
 
 # **Team Members**
