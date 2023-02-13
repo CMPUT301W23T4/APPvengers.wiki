@@ -18,7 +18,7 @@ None
 |Everyone	| Read project part 1 and think of project names	| 
 |Charvi	        | Email professor about group member dropping the course| 
 
-# Meeting#2: February 6, 2023
+# Meeting#2: February 1, 2023
 ## Mode of Meeting
 In-Person During Lab
 
@@ -36,7 +36,31 @@ In-Person During Lab
 |Who            |   What  	        |  
 |:-------------:|:---------------------:|
 |Everyone	| Complete project part 1	| 
-|Charvi	        | Email professor the submission for project part 1| 
+|Charvi	        | Email the professor the submission for project part 1| 
+
+# Meeting#3: February 6, 2023
+## Mode of Meeting
+Discord
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Charvi Dhamija
+- [x] Derek Frevel
+- [x] Leo Xie
+
+## Tasks Finished
+- Finished project 1
+- Assigned group work to everyone
+
+## Takeaways
+|Who            |   What  	        |  
+|:-------------:|:---------------------:|
+|Akash 	| Work on User Interface for the App	| 
+|Thien	        | Work on Storyboard| 
+|Charvi	        | Work on logo, wikipage, major dialog|
+|Derek        | Work on Product backlog|  
+|Leo	        | Work on CRC cards| 
 
 
 
