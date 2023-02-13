@@ -18,7 +18,7 @@ None
 |Everyone	| Read project part 1 and think of project names	| 
 |Charvi	        | Email professor about group member dropping the course| 
 
-# Meeting#2: February 1, 2023
+# Meeting#2: February 6, 2023
 ## Mode of Meeting
 In-Person During Lab
 
