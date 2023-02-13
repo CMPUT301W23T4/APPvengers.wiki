@@ -15,15 +15,15 @@
 |thienhuynhhh	| Ba Thien Huynh|  bth      |
 |banana	        | Leo Xie	|  wangshu  |
 
-## **Project Part 2 Deliverables**
+# **Project Part 2 Deliverables**
 
 N/A
 
-## **Project Part 3 Deliverables**
+# **Project Part 3 Deliverables**
 
 N/A
 
-## **Project Part 4 Deliverables**
+# **Project Part 4 Deliverables**
 
 N/A
 
