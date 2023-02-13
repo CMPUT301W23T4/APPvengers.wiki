@@ -15,15 +15,12 @@
 |thienhuynhhh	| Ba Thien Huynh|  bth      |
 |banana	        | Leo Xie	|  wangshu  |
 
-# **Project Part 2 Deliverables**
+# **Project Deliverables**
+## Project 1
+* [teams](https://github.com/CMPUT301W23T4/APPvengers/blob/main/doc/team.txt)
+## Project 2
+## Project 3
+## Project 4
 
-N/A
 
-# **Project Part 3 Deliverables**
-
-N/A
-
-# **Project Part 4 Deliverables**
-
-N/A
 
