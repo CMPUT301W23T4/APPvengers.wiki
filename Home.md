@@ -3,6 +3,7 @@
 
 # **Meeting Minutes**
 * [Minutes January 30, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting1-january-30-2023)
+* Minutes February 6, 2023
 
 
 # **Team Members**
