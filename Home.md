@@ -2,7 +2,7 @@
 ![QRCityLogo](https://user-images.githubusercontent.com/116331877/218446387-5566a37e-499a-4608-96be-d19df3c50ea1.jpg)
 
 # *Team Members*
-|  Username	|   Name	|   CCID    |
+|GitHub Username|   Name	|   CCID    |
 |:-------------:|:-------------:|:---------:|
 |Derek-Frevel	| Derek Frevel	|  dfrevel  |
 |akxsh	        | Akash Sharma	|  akash5   |
