@@ -12,18 +12,15 @@
 * Conducted communicative voice call
 ## Derek
 * Defined the User Stories
-* Contributed to the UI Storyboard
 * Contributed to the UI design
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
 ## Leo
 * Defined the Object-Oriented Analysis using CRC cards
-* Contributed to the UI design
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
 ## Thien 
 * Defined the UI Storyboard
-* Contributed to the UI design
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
 
