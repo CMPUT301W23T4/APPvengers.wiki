@@ -5,7 +5,7 @@
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
 ## Charvi
-* Defined the backlogs for the UI design
+* Defined the major dialogs for the UI design
 * Contributed to the UI design
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
