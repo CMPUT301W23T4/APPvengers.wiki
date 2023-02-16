@@ -1,4 +1,4 @@
-# **February 15, 2023 **
+# **February 15, 2023**
 ## **Storyboard Sequence**
 * Change the resolution of the screenshot; they are blurred
 * Use Realistic Data in your mockups, and update it as you move forward (Example: changing the username to actual given data)
@@ -17,7 +17,7 @@
 
 ## **General Feedback** 
 * Get more members to work on one task rather than assigning tasks to one person (More teamwork)
-* For part 3, although you must submit 50%, try submitting as much as possible to have enough time for feedback and modifications.
+* For part 3, although you must submit 50%, try submitting as much as possible to have enough time for feedback and modifications
 
 
 
