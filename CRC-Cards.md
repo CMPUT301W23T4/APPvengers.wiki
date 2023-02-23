@@ -14,7 +14,7 @@
 | See the total user score                                     |                                                              |
 | View other players' profiles                                 |                                                              |
 | Check if others have scanned the same code                   |                                                              |
-| browse QR codes                                              |                                                              |
+| Browse QR codes                                              |                                                              |
 
 
 ## Scannable Code
@@ -102,7 +102,7 @@
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Be user                                                      | User                                                         |
 | Delete other users                                           | Score Tracker                                                |
-| delete QR codes                                              | Scannable code                                               |
+| Delete QR codes                                              | Scannable code                                               |
 | Delete photos                                                | Camera                                                       |
 |                                                              | Authenticator                                                |
 |                                                              | Code List                                                    |
