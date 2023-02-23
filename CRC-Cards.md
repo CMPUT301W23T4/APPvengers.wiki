@@ -79,6 +79,11 @@
 | Contains a picture of the scannable code or location         | Camera                                                       |
 | Can be viewed by user                                        | Scannable code                                               |
 
+## Upload
+|                       Responsibilities                       |                        Collaborators                         |
+|--------------------------------------------------------------|--------------------------------------------------------------|
+| Upload object photo                                          | User                                                         |
+|                                                              | Photo                                                        |
 
 ## User List
 |                       Responsibilities                       |                        Collaborators                         |
