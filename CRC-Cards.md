@@ -3,7 +3,7 @@
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Generate score                                               | Score tracker                                                |
-| Get QR code contents                                         | scannable code                                               |
+|                                          | scannable code                                               |
 
 
 ## Camera
@@ -17,7 +17,7 @@
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Scan QR codes                                                | User                                                         |
-|                                                              | ScoreTracker                                                 |
+| Get QR code contents                                                             | ScoreTracker                                                 |
 |                                                              | Scannable Code                                               |
 |                                                              | Camera                                                       |
 
