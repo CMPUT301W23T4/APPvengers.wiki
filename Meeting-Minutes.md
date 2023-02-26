@@ -132,10 +132,10 @@ Completed CRC cards
 ## Takeaways
 |Who            |   What  	        |  
 |:-------------:|:---------------------:|
-|Akash 	        | | 
-|Thien	        | | 
-|Charvi	        | |
-|Derek          | |  
-|Leo	        | |
+|Akash 	        | Implement map and scannable code | 
+|Thien	        | Implement scannable code | 
+|Charvi	        | Implement QR scanner and setup Database |
+|Derek          | Implement QR scanner and scoring system |  
+|Leo	        | Implement map and setup database |
 
 Revisit TA feedback about the storyboard closer to the end of this project part.
