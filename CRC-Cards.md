@@ -14,7 +14,7 @@
 | See the total user score                                     |                                                              |
 | View other players' profiles                                 |                                                              |
 | Check if others have scanned the same code                   |                                                              |
-| Browse QR codes                                              |                                                              |
+| browse QR codes                                              |                                                              |
 
 
 ## Scannable Code
@@ -79,13 +79,15 @@
 | Contains a picture of the scannable code or location         | Camera                                                       |
 | Can be viewed by user                                        | Scannable code                                               |
 
+
 ## Upload
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Upload object photo                                          | User                                                         |
 |                                                              | Photo                                                        |
 
-## User List
+
+## User Listview
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display all users                                            | User                                                         |
@@ -107,14 +109,14 @@
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Be user                                                      | User                                                         |
 | Delete other users                                           | Score Tracker                                                |
-| Delete QR codes                                              | Scannable code                                               |
+| delete QR codes                                              | Scannable code                                               |
 | Delete photos                                                | Camera                                                       |
 |                                                              | Authenticator                                                |
 |                                                              | Code List                                                    |
 |                                                              | Geolocation                                                  |
 
 
-## Highscore List
+## Highscore Listview
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display high scores                                          | User                                                         |
@@ -163,7 +165,7 @@
 | Sign up button                                               |                                                              |
 
 
-## QR Code List View
+## QR Code Listview
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display codes and scores                                     | User                                                         |
@@ -186,7 +188,7 @@
 | Zoom in, zoom out                                            | Geolocation                                                  |
 
 
-## Highscore List View
+## Highscore Listview
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Show highest scoring codes across all users                  | User                                                         |
@@ -199,7 +201,7 @@
 | Display user profile                                         | User                                                         |
 
 
-## User List View
+## User Listview
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display Users                                                | User                                                         |
