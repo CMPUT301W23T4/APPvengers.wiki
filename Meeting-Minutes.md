@@ -92,7 +92,23 @@ In-Person During Lab
 |Leo	        | Work on CRC cards|
 
 
+***
+# Meeting#5: February 21, 2023
+## Mode of Meeting
+Discord
 
-
-
-
+## Attendance
+- [x] Ba Thien Huynh
+- [x] Charvi Dhamija
+- [x] Derek Frevel
+- [x] Leo Xie
+## Tasks Finished
+Went over TA feedback and assigned group work to everyone to finalize project part 2 preparation depending on TA feedback
+## Takeaways
+|Who            |   What  	        |  
+|:-------------:|:---------------------:|
+|Akash 	| Github, product backlog, CRC card	| 
+|Thien	        |  Github, product backlog, CRC card| 
+|Charvi	        | Github, product backlog, CRC card|
+|Derek        |Github, storyboard sequence, CRC card|  
+|Leo	        | Github, product backlog, storyboard sequence|
