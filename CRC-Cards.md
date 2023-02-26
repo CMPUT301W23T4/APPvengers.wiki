@@ -89,13 +89,6 @@
 
 
 # View
-## Map
-|                       Responsibilities                       |                        Collaborators                         |
-|--------------------------------------------------------------|--------------------------------------------------------------|
-| Show user location                                           | User                                                         |
-| Show locations of scanned codes                              | Scannable Code                                               |
-|                                                              | Geolocation                                                  |
-
 
 ## QR Code View
 |                       Responsibilities                       |                        Collaborators                         |
@@ -163,6 +156,8 @@
 | Display map                                                  | User                                                         |
 | Display Scannable Codes on the map                           | Map                                                          |
 | Zoom in, zoom out                                            | Geolocation                                                  |
+| Display Scanned codes ||
+| Display the user's current location (if enabled) ||
 
 
 ## User Profile View
