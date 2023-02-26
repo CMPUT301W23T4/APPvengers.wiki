@@ -62,7 +62,7 @@ Discord
 |:-------------:|:---------------------:|
 |Akash 	| Work on User Interface for the App	| 
 |Thien	        | Work on Storyboard| 
-|Charvi	        | Work on logo, wikipage, major dialog|
+|Charvi	        | Work on the logo, wikipage, major dialog|
 |Derek        | Work on Product backlog|  
 |Leo	        | Work on CRC cards| 
 
@@ -93,6 +93,7 @@ In-Person During Lab
 
 
 ***
+
 # Meeting#5: February 21, 2023
 ## Mode of Meeting
 Discord
@@ -112,3 +113,29 @@ Went over TA feedback and assigned group work to everyone to finalize project pa
 |Charvi	        | Github, product backlog, CRC card|
 |Derek        |Github, storyboard sequence, CRC card|  
 |Leo	        | Github, product backlog, storyboard sequence|
+
+***
+
+# Meeting#5: February 21, 2023
+## Mode of Meeting
+Discord
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Derek Frevel
+- [x] Leo Xie
+
+## Tasks Finished
+Completed CRC cards
+
+## Takeaways
+|Who            |   What  	        |  
+|:-------------:|:---------------------:|
+|Akash 	        | | 
+|Thien	        | | 
+|Charvi	        | |
+|Derek          | |  
+|Leo	        | |
+
+Revisit TA feedback about the storyboard closer to the end of this project part.
