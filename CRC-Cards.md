@@ -3,21 +3,21 @@
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Generate score                                               | Score tracker                                                |
-|                                          | scannable code                                               |
+| Get QR code contents                                         | scannable code                                               |
 
 
 ## Camera
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
-| Take photos of QR codes                                      | Scannable Code                                               |
-| Take photos of locations                                     | Photo                                                        |
+| Take photos of locations                                     | Scannable Code                                               |
+| View QR codes and barcodes                                   | Photo                                                        |
 
 
 ## QR Scanner
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
-| Scan QR codes                                                | User                                                         |
-| Get QR code contents                                                             | ScoreTracker                                                 |
+| Scan QR codes and barcodes                                   | User                                                         |
+| Get content of scanned codes                                 | ScoreTracker                                                 |
 |                                                              | Scannable Code                                               |
 |                                                              | Camera                                                       |
 
@@ -27,7 +27,7 @@
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Be user                                                      | User                                                         |
 | Delete other users                                           | Score Tracker                                                |
-| delete QR codes                                              | Scannable code                                               |
+| Delete QR codes                                              | Scannable code                                               |
 | Delete photos                                                | Camera                                                       |
 |                                                              | Authenticator                                                |
 |                                                              | Code List                                                    |
@@ -50,25 +50,25 @@
 | See the total user score                                     |                                                              |
 | View other players' profiles                                 |                                                              |
 | Check if others have scanned the same code                   |                                                              |
-| browse QR codes                                              |                                                              |
+| Browse QR codes                                              |                                                              |
 
 
 # Model
 ## Scannable Code
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
-| Have a picture taken by the user                             | Camera                                                       |
+| Store a picture taken by the user                            | Camera                                                       |
 | Store user comments                                          | User                                                         |
-| Get scored by Score Tracker                                  | Score Tracker                                                |
-| Have Geolocation                                             | Geolocation                                                  |
-| Be displayed on the map                                      | Photo                                                        |
+| Store a score from Score Tracker                             | Score Tracker                                                |
+| Store Geolocation                                            | Geolocation                                                  |
+|                                                              | Photo                                                        |
 
 
 ## Photo
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
-| Contains a picture of the scannable code or location         | Camera                                                       |
-| Can be viewed by user                                        | Scannable code                                               |
+| Contains image data of a location                            | Camera                                                       |
+|                                                              | Scannable code                                               |
 
 
 ## Score Tracker
@@ -89,14 +89,12 @@
 
 
 # View
-
 ## QR Code View
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display QR code                                              | User                                                         |
 | Display Score                                                | Scannable Code                                               |
-| Be deleted by the owner                                      |                                                              |
-| Have object photo                                            |                                                              |
+| Display object photo                                         |                                                              |
 
 
 ## User Listview
@@ -156,8 +154,8 @@
 | Display map                                                  | User                                                         |
 | Display Scannable Codes on the map                           | Map                                                          |
 | Zoom in, zoom out                                            | Geolocation                                                  |
-| Display Scanned codes ||
-| Display the user's current location (if enabled) ||
+| Display Scanned codes                                        |                                                              |
+| Display the user's current location (if enabled)             |                                                              |
 
 
 ## User Profile View
@@ -194,6 +192,7 @@
 |                                                              | Authenticator                                                |
 |                                                              | Owner                                                        |
 |                                                              | User List                                                    |
+|                                                              | Database                                                     |
 
 
 ## Upload
@@ -201,6 +200,7 @@
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Upload object photo                                          | User                                                         |
 |                                                              | Photo                                                        |
+|                                                              | Database                                                     |
 
 
 ## Authenticator
@@ -208,6 +208,7 @@
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Determine if a user is a player or owner                     | User                                                         |
 | Knows current user id                                        | Owner                                                        |
+|                                                              | Database                                                     |
 
 
 ## Database
@@ -215,5 +216,7 @@
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Connect with an external database                            | User                                                         |
 | Store and retrieve user data                                 | UserData                                                     |
+|                                                              | Authenticator                                                |
+|                                                              | Upload                                                       |
 
 
