@@ -139,3 +139,16 @@ Completed CRC cards
 |Leo	        | Implement map and setup database |
 
 Revisit TA feedback about the storyboard closer to the end of this project part.
+
+# Meeting#5: March 1, 2023
+## Mode of Meeting
+In-person
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Derek Frevel
+
+## Takeaways
+- TA feedback: we need to bring a UML diagram to the next TA meeting
+- Discussed how to pass the hash value of a QR code between classes
