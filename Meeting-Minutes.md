@@ -1,4 +1,4 @@
-# Meeting#1: January 30, 2023
+# Meeting #1: January 30, 2023
 ## Mode of Meeting
 Discord
 
@@ -20,7 +20,7 @@ None
 
 ***
 
-# Meeting#2: February 1, 2023
+# Meeting #2: February 1, 2023
 ## Mode of Meeting
 In-Person During Lab
 
@@ -42,7 +42,7 @@ In-Person During Lab
 
 ***
 
-# Meeting#3: February 6, 2023
+# Meeting #3: February 6, 2023
 ## Mode of Meeting
 Discord
 
@@ -62,13 +62,13 @@ Discord
 |:-------------:|:---------------------:|
 |Akash 	| Work on User Interface for the App	| 
 |Thien	        | Work on Storyboard| 
-|Charvi	        | Work on the logo, wikipage, major dialog|
+|Charvi	        | Work on the logo, wiki page, major dialog|
 |Derek        | Work on Product backlog|  
 |Leo	        | Work on CRC cards| 
 
 ***
 
-# Meeting#4: February 8, 2023
+# Meeting #4: February 8, 2023
 ## Mode of Meeting
 In-Person During Lab
 
@@ -87,14 +87,14 @@ In-Person During Lab
 |:-------------:|:---------------------:|
 |Akash 	| Work on User Interface for the App	| 
 |Thien	        | Work on Storyboard| 
-|Charvi	        | Work on logo, wikipage, major dialog|
+|Charvi	        | Work on the logo, wiki page, major dialog|
 |Derek        | Work on Product backlog|  
 |Leo	        | Work on CRC cards|
 
 
 ***
 
-# Meeting#5: February 21, 2023
+# Meeting #5: February 21, 2023
 ## Mode of Meeting
 Discord
 
@@ -116,7 +116,7 @@ Went over TA feedback and assigned group work to everyone to finalize project pa
 
 ***
 
-# Meeting#5: February 21, 2023
+# Meeting #6: February 26, 2023
 ## Mode of Meeting
 Discord
 
@@ -140,7 +140,7 @@ Completed CRC cards
 
 Revisit TA feedback about the storyboard closer to the end of this project part.
 
-# Meeting#5: March 1, 2023
+# Meeting #7: March 1, 2023
 ## Mode of Meeting
 In-person
 
