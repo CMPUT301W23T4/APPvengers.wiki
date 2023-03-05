@@ -151,4 +151,15 @@ In-person
 
 ## Takeaways
 - TA feedback: we need to bring a UML diagram to the next TA meeting
-- Discussed how to pass the hash value of a QR code between classes
+- Discussed ideas on how to pass the hash value of a QR code between classes
+
+# Meeting #7: March 5, 2023
+## Mode of Meeting
+Discord
+
+## Attendance
+- [x] Ba Thien Huynh
+- [x] Derek Frevel
+
+## Takeaways
+- Clarified how the QR scanner and the scannable code classes/fragments should interact
