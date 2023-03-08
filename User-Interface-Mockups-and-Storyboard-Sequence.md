@@ -5,5 +5,5 @@
 ![0004](https://user-images.githubusercontent.com/64134506/218463540-3d65275b-3180-4c61-941c-59a108723ae4.jpg)
 ![0005](https://user-images.githubusercontent.com/64134506/218463544-e41cd61c-54ea-4904-b1ac-eb4304e8121e.jpg)
 # Story Board Sequences
-![image](https://user-images.githubusercontent.com/64134506/223597666-9581819b-f93c-4034-898f-8d49267e80ac.png)
+UI Diagram.pdf
 
