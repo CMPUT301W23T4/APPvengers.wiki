@@ -164,3 +164,17 @@ Discord
 ## Takeaways
 - Clarified how the QR scanner and the scannable code classes/fragments should interact
 - Added 5 new tasks to the task board, did not assign people to specific tasks
+
+# Meeting #9: March 15, 2023
+## Mode of Meeting
+Discord
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Charvi Dhamija
+- [x] Derek Frevel
+- [x] Leo Xie
+
+## Takeaways
+- Assigned tasks which were unassigned
