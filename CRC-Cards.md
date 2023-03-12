@@ -5,22 +5,13 @@
 | Generate score                                               | Score tracker                                                |
 | Get QR code contents                                         | scannable code                                               |
 
-
-## Camera
-|                       Responsibilities                       |                        Collaborators                         |
-|--------------------------------------------------------------|--------------------------------------------------------------|
-| Take photos of locations                                     | Scannable Code                                               |
-| View QR codes and barcodes                                   | Photo                                                        |
-
-
-## QR Scanner
+## Code Scanner
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Scan QR codes and barcodes                                   | User                                                         |
 | Get content of scanned codes                                 | ScoreTracker                                                 |
 |                                                              | Scannable Code                                               |
 |                                                              | Camera                                                       |
-
 
 ## Owner
 |                       Responsibilities                       |                        Collaborators                         |
@@ -32,7 +23,6 @@
 |                                                              | Authenticator                                                |
 |                                                              | Code List                                                    |
 |                                                              | Geolocation                                                  |
-
 
 ## User
 |                       Responsibilities                       |                        Collaborators                         |
@@ -63,14 +53,6 @@
 | Store Geolocation                                            | Geolocation                                                  |
 |                                                              | Photo                                                        |
 
-
-## Photo
-|                       Responsibilities                       |                        Collaborators                         |
-|--------------------------------------------------------------|--------------------------------------------------------------|
-| Contains image data of a location                            | Camera                                                       |
-|                                                              | Scannable code                                               |
-
-
 ## Score Tracker
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
@@ -79,7 +61,6 @@
 | Show statistics                                              | Scoring system                                               |
 | Remove codes                                                 |                                                              |
 
-
 ## Geolocation
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
@@ -87,38 +68,20 @@
 | Determine the location of other QR codes                     | Scannable Code                                               |
 |                                                              | User                                                         |
 
-
 # View
+## QR Scanner View
+|                       Responsibilities                       |                        Collaborators                         |
+|--------------------------------------------------------------|--------------------------------------------------------------|
+| Display preview of QR code while scanning                    | Scannable code view                                          |
+|                                                              | Code Scanner                                                 |
+|                                                              |                                                              |
+
 ## QR Code View
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display QR code                                              | User                                                         |
 | Display Score                                                | Scannable Code                                               |
 | Display object photo                                         |                                                              |
-
-
-## User Listview
-|                       Responsibilities                       |                        Collaborators                         |
-|--------------------------------------------------------------|--------------------------------------------------------------|
-| Display all users                                            | User                                                         |
-| Allow owner to delete users                                  | Score Tracker                                                |
-|                                                              | User List View                                               |
-
-
-## Highscore Listview
-|                       Responsibilities                       |                        Collaborators                         |
-|--------------------------------------------------------------|--------------------------------------------------------------|
-| Display high scores                                          | User                                                         |
-|                                                              | Score Tracker                                                |
-
-
-## Photo View
-|                       Responsibilities                       |                        Collaborators                         |
-|--------------------------------------------------------------|--------------------------------------------------------------|
-| Display photos taken                                         | User                                                         |
-|                                                              | Camera                                                       |
-|                                                              | Photo                                                        |
-
 
 ## Control Panel View
 |                       Responsibilities                       |                        Collaborators                         |
@@ -131,14 +94,12 @@
 | Map button                                                   |                                                              |
 | Show username, score, and rank                               |                                                              |
 
-
 ## QR Code Listview
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display codes and scores                                     | User                                                         |
 |                                                              | Scannable Code                                               |
 |                                                              | Score Tracker                                                |
-
 
 ## Welcome Screen View
 |                       Responsibilities                       |                        Collaborators                         |
@@ -157,12 +118,10 @@
 | Display Scanned codes                                        |                                                              |
 | Display the user's current location (if enabled)             |                                                              |
 
-
 ## User Profile View
 |                       Responsibilities                       |                        Collaborators                         |
 |--------------------------------------------------------------|--------------------------------------------------------------|
 | Display user profile                                         | User                                                         |
-
 
 ## User Listview
 |                       Responsibilities                       |                        Collaborators                         |
@@ -170,7 +129,6 @@
 | Display Users                                                | User                                                         |
 | Delete button (Owner only)                                   | User List                                                    |
 | Open user profiles                                           |                                                              |
-
 
 ## Highscore Listview
 |                       Responsibilities                       |                        Collaborators                         |
