@@ -140,6 +140,8 @@ Completed CRC cards
 
 Revisit TA feedback about the storyboard closer to the end of this project part.
 
+***
+
 # Meeting #7: March 1, 2023
 ## Mode of Meeting
 In-person
@@ -153,6 +155,8 @@ In-person
 - TA feedback: we need to bring a UML diagram to the next TA meeting
 - Discussed ideas on how to pass the hash value of a QR code between classes
 
+***
+
 # Meeting #8: March 5, 2023
 ## Mode of Meeting
 Discord
@@ -164,6 +168,8 @@ Discord
 ## Takeaways
 - Clarified how the QR scanner and the scannable code classes/fragments should interact
 - Added 5 new tasks to the task board, did not assign people to specific tasks
+
+***
 
 # Meeting #9: March 8, 2023
 ## Mode of Meeting
