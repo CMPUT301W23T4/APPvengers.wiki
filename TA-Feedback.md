@@ -19,6 +19,8 @@
 * Get more members to work on one task rather than assigning tasks to one person (More teamwork)
 * For part 3, although you must submit 50%, try submitting as much as possible to have enough time for feedback and modifications
 
+*** 
+
 # **March 8, 2023**
 ## **UML Diagram**
 * The UML has to be 100% completed
