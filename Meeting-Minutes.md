@@ -165,7 +165,7 @@ Discord
 - Clarified how the QR scanner and the scannable code classes/fragments should interact
 - Added 5 new tasks to the task board, did not assign people to specific tasks
 
-# Meeting #9: March 15, 2023
+# Meeting #9: March 8, 2023
 ## Mode of Meeting
 Discord
 
