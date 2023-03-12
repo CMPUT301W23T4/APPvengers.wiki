@@ -19,7 +19,15 @@
 * Get more members to work on one task rather than assigning tasks to one person (More teamwork)
 * For part 3, although you must submit 50%, try submitting as much as possible to have enough time for feedback and modifications
 
-
+# **March 8, 2023**
+## **UML Diagram**
+* The UML has to be 100% completed
+* For the diagram: UI Classes, Controller class, Model classes
+* Distinguish the classes either by colours or layers
+* Make sure to connect each class with at least one class. 
+* Make sure you know what the multiplicity of a relationship is, and how to implement that
+* Make sure you know what’s the difference between creating a list attribute and having a one-to-many relationship. 
+* If you have one-to-many relationships in the classes, you do not need to keep the list attribute
 
 
 
