@@ -184,3 +184,21 @@ Discord
 
 ## Takeaways
 - Assigned tasks which were unassigned
+
+***
+
+# Meeting #9: March 12, 2023
+## Mode of Meeting
+Discord
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Charvi Dhamija
+- [x] Derek Frevel
+- [x] Leo Xie
+
+## Takeaways
+- Update the UML diagram
+- Work on database
+- Don't go beyond the halfway checkpoint tasks
