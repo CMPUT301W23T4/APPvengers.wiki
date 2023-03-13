@@ -6,5 +6,5 @@ Created with Figma at https://www.figma.com
 
 UML TODO:
 - Add map views
-- Add add user profile search
+- Add user profile search
 - Add map searching
