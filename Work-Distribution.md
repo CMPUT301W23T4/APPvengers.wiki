@@ -30,10 +30,11 @@
 # Project Part 3
 
 ## Akash
-* 
-*  
-* 
-* 
+* Implemented the Home and Settings Screen
+* Updated the Storyboard Sequences and User Interface Mockups 
+* Updated the UML diagram 
+* Contributed to project task planning
+* Remotely and in person communicated strongly with the team
 ## Charvi
 * Created database manager which helps in adding user to the database and retrieving the users when needed
 * Contributed to the storyboard sequences 
