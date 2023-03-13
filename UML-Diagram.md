@@ -5,6 +5,6 @@
 Created with Figma at https://www.figma.com
 
 UML TODO:
-- Add Map views
-- Add add User profile search
+- Add map views
+- Add add user profile search
 - Add map searching
