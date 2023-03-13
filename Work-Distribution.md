@@ -45,7 +45,9 @@
 * Converted CRC cards from images to table format (reworked some of them as well)
 * Fully implemented QR code scanning capabilities (including calculating the hash value of a code)
 * Fully implemented scoring/naming system that utilizes the hash values
-* Partially implemented the listview for viewing the users scanned codes
+* Collaborated with Ethan (Thien) to create and add new QR codes to a user's list of scanned codes
+* Partially implemented the listview for viewing the user's list of scanned codes
+* Various contributions to the UML Diagram
 
 ## Leo
 * 
