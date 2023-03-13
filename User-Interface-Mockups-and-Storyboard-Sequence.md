@@ -1,3 +1,8 @@
+# Updated Story Board Screen Descriptions
+
+# Updated Story Board Sequences
+
+
 # Story Board Screen Descriptions
 ![0001](https://cdn.discordapp.com/attachments/1061528740183670838/1074672469094441071/0001.jpg)
 ![0002](https://user-images.githubusercontent.com/64134506/218463522-1b0ea835-8d8e-4566-87c7-9704ad3aad27.jpg)
