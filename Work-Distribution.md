@@ -35,10 +35,9 @@
 * 
 * 
 ## Charvi
-*
-*
-*
-*
+* Created database manager which helps in adding user to the database and retrieving the users when needed
+* Contributed to the storyboard sequences 
+* Contributed to managing github
 
 
 ## Derek
