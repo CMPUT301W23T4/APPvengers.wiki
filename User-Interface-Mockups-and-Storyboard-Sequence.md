@@ -27,13 +27,13 @@
 
 
 
-# Story Board Screen Descriptions
+# Previous Version: Story Board Screen Descriptions 
 ![0001](https://cdn.discordapp.com/attachments/1061528740183670838/1074672469094441071/0001.jpg)
 ![0002](https://user-images.githubusercontent.com/64134506/218463522-1b0ea835-8d8e-4566-87c7-9704ad3aad27.jpg)
 ![0003](https://user-images.githubusercontent.com/64134506/218463534-151b9724-2c72-4b12-a604-6e610e49c735.jpg)
 <img width="733" alt="Screen Shot 2023-03-13 at 2 14 38 PM" src="https://user-images.githubusercontent.com/64134506/224822054-4b3ee74d-83b6-4f06-b328-04471412d167.png">
 ![0005](https://user-images.githubusercontent.com/64134506/218463544-e41cd61c-54ea-4904-b1ac-eb4304e8121e.jpg)
-# Story Board Sequences
+# Previous Version: Story Board Sequences
 ![download (1)](https://user-images.githubusercontent.com/64134506/223598222-b7013d4c-bc43-4024-be1d-146aee2853ae.png)
 
 
