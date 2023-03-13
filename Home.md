@@ -16,7 +16,7 @@
 * [Minutes February 1, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting-2-february-1-2023)
 * [Minutes February 6, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting-3-february-6-2023)
 * [Minutes February 8, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting-4-february-8-2023)
-* [Minutes February 21, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting5-february-21-2023)
+* [Minutes February 21, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting-5-february-21-2023)
 * [Minutes February 26, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting-6-february-26-2023)
 * [Minutes March 1, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting-7-march-1-2023)
 * [Minutes March 5, 2023](https://github.com/CMPUT301W23T4/APPvengers/wiki/Meeting-Minutes#meeting-8-march-5-2023)
