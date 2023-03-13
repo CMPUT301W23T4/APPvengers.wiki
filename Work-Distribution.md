@@ -36,16 +36,17 @@
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
 ## Charvi
-* Created database manager which helps in adding user to the database and retrieving the users when needed
+* Created database manager which helps in adding users to the database and retrieving the users when needed
 * Contributed to the storyboard sequences 
-* Managed the Github Wiki
+* Managed the GitHub Wiki
 
 
 ## Derek
-* 
-* 
-* 
-* 
+* Converted CRC cards from images to table format (reworked some of them as well)
+* Fully implemented QR code scanning capabilities (including calculating the hash value of a code)
+* Fully implemented scoring/naming system that utilizes the hash values
+* Partially implemented the listview for viewing the users scanned codes
+
 ## Leo
 * 
 * 
