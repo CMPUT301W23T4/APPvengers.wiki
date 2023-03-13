@@ -50,8 +50,8 @@
 * 
 * 
 ## Thien 
-* 
-*
-*
+* Create the fragment after scanning the QR code successfully and receiving all input data from the user 
+* Create the scannable code class 
+* Update the UML diagram 
 
 
