@@ -20,7 +20,8 @@
 
 # Updated Story Board Sequences
 
-![UI_Diagram_Update 2_page-0001 (1)](https://user-images.githubusercontent.com/64134506/224830214-6d219fe3-e9c5-4448-897d-9f5e9ef2eab7.jpg)
+
+<img width="1116" alt="Screen Shot 2023-03-13 at 2 56 49 PM" src="https://user-images.githubusercontent.com/64134506/224830514-cfe6f06b-d530-4b4f-b417-c49babb70ef4.png">
 
 
 
