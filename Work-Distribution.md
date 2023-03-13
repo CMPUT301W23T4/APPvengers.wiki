@@ -34,11 +34,12 @@
 * 
 * 
 ## Charvi
-* Contributed to the UI Storyboard & Sequences
-* Contributed to the UI design
-* Contributed to project task planning
-* Remotely and in person communicated strongly with the team
-* Conducted communicative voice call
+*
+*
+*
+*
+
+
 ## Derek
 * 
 * 
