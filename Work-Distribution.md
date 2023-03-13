@@ -24,7 +24,7 @@
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
 
-** 
+
 
 # Project Part 3
 
