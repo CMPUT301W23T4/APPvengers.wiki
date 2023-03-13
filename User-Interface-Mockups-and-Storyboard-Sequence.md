@@ -1,6 +1,5 @@
 # Updated Story Board Screen Descriptions
 <img width="1115" alt="Screen Shot 2023-03-13 at 2 07 09 PM" src="https://user-images.githubusercontent.com/64134506/224820188-06f68bd5-2f3c-4de6-8681-d3e1abdafd95.png">
-08723ae4.jpg)
 
 # Updated Story Board Sequences
 
