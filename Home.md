@@ -37,7 +37,7 @@
 * [Work Distribution](https://github.com/CMPUT301W23T4/APPvengers/wiki/Work-Distribution)
 ## Project Part 3
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T4/projects/3/views/1)
-* [Updated User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T4/APPvengers/wiki/User-Interface-Mockups-and-Storyboard-Sequence#updated-story-board-screen-descriptions)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T4/APPvengers/wiki/User-Interface-Mockups-and-Storyboard-Sequence#updated-story-board-screen-descriptions)
 * [UML Diagram](https://github.com/CMPUT301W23T4/APPvengers/wiki/UML-Diagram#uml-wip)
 * [Work Distribution](https://github.com/CMPUT301W23T4/APPvengers/wiki/Work-Distribution)
 
