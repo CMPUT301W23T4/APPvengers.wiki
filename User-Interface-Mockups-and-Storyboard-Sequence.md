@@ -4,7 +4,10 @@
 <img width="1004" alt="Screen Shot 2023-03-13 at 2 16 54 PM" src="https://user-images.githubusercontent.com/64134506/224822349-6117581d-9d9d-4030-b1fa-f75d466da94d.png">
 <img width="875" alt="Screen Shot 2023-03-13 at 2 17 49 PM" src="https://user-images.githubusercontent.com/64134506/224822628-1f795a4c-3b30-462d-9117-a26ad0e2d941.png">
 <img width="1108" alt="Screen Shot 2023-03-13 at 2 18 59 PM" src="https://user-images.githubusercontent.com/64134506/224822838-d3d7d76b-7cc5-4fe1-b518-4c37de3594e9.png">
-
+<img width="1049" alt="Screen Shot 2023-03-13 at 2 20 43 PM" src="https://user-images.githubusercontent.com/64134506/224823216-5970ba59-ba70-4b30-9bef-202d14a39edb.png">
+<img width="954" alt="Screen Shot 2023-03-13 at 2 21 10 PM" src="https://user-images.githubusercontent.com/64134506/224823322-a4f19262-bbf9-4dfb-a336-4f0e7cdfbc1f.png">
+<img width="1143" alt="Screen Shot 2023-03-13 at 2 21 31 PM" src="https://user-images.githubusercontent.com/64134506/224823398-cdb1dddc-a3ea-4cb7-a9bd-aa6220a91576.png">
+<img width="1149" alt="Screen Shot 2023-03-13 at 2 21 52 PM" src="https://user-images.githubusercontent.com/64134506/224823469-300a103b-df5a-46d1-8cf0-3146287133b3.png">
 
 
 
@@ -19,6 +22,7 @@
 ![0005](https://user-images.githubusercontent.com/64134506/218463544-e41cd61c-54ea-4904-b1ac-eb4304e8121e.jpg)
 # Story Board Sequences
 ![download (1)](https://user-images.githubusercontent.com/64134506/223598222-b7013d4c-bc43-4024-be1d-146aee2853ae.png)
+
 
 
 
