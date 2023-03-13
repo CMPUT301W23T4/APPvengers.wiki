@@ -20,7 +20,8 @@
 
 # Updated Story Board Sequences
 
-[UI_Diagram_Update (2).pdf](https://github.com/CMPUT301W23T4/APPvengers/files/10961781/UI_Diagram_Update.2.pdf)
+![UI_Diagram_Update 2_page-0001 (1)](https://user-images.githubusercontent.com/64134506/224830214-6d219fe3-e9c5-4448-897d-9f5e9ef2eab7.jpg)
+
 
 
 
