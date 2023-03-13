@@ -50,9 +50,12 @@
 * Various contributions to the UML Diagram
 
 ## Leo
-* 
-* 
-* 
+* Fully implemented map view and the geolocation
+* Partially implemented the User Profile
+* Updated the UML diagram 
+* Fully implemented User
+* Collaborated Charvi on database
+
 ## Thien 
 * Create the fragment after scanning the QR code successfully and receiving all input data from the user 
 * Create the scannable code class 
