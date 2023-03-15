@@ -31,5 +31,24 @@
 * Make sure you know what’s the difference between creating a list attribute and having a one-to-many relationship. 
 * If you have one-to-many relationships in the classes, you do not need to keep the list attribute
 
+# **March 8, 2023**
+## **Test Cases**
+* Have the test cases for all the structural classes
+* Work on github actions
+* Start working on test cases asap
+* Have more unit tests
+
+## **Demo**
+* Search and Ranking has not been implemented yet for the halfway checkpoint
+* Whenever you scan a code, you have to generate a picture for QR code (any picture, or you could use any PI)
+* You could use the hash and give it to any API on the internet, and it will return you an image. There are also websites that do that. 
+* QRScanner & Picture is working, but not connected to the firestore. 
+* The nearby location is not working. 
+
+
+## **Priorities**
+* Prioritize the test cases
+* Prioritize the database
+
 
 
