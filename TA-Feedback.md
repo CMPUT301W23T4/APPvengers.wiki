@@ -39,7 +39,7 @@
 * Have more unit tests
 
 ## **Coding Invention**
-*Consistent coding invention: Design pattern or NBC pattern. Don't have all the classes in one package. Create a package for model, UI Package, etc
+* Consistent coding invention: Design pattern or NBC pattern. Don't have all the classes in one package. Create a package for model, UI Package, etc
 
 ## **Demo**
 * Search and Ranking has not been implemented yet for the halfway checkpoint
