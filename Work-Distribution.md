@@ -35,9 +35,11 @@
 * Updated the UML diagram 
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
+
 ## Charvi
 * Created database manager which helps in adding users to the database and retrieving the users when needed
-* Contributed to the storyboard sequences 
+* Collaborated with Leo for database
+* Contributed to the storyboard sequences by collaborating with Akash
 * Contributed to UML Diagram
 * Managed the GitHub Wiki
 
@@ -55,7 +57,7 @@
 * Partially implemented the User Profile
 * Updated the UML diagram 
 * Fully implemented User
-* Collaborated Charvi on database
+* Collaborated with Charvi on database
 
 ## Thien 
 * Create the fragment after scanning the QR code successfully and receiving all input data from the user 
