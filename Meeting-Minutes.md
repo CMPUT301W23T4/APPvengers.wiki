@@ -183,11 +183,11 @@ Discord
 - [x] Leo Xie
 
 ## Takeaways
-- Assigned tasks which were unassigned
+- Assigned tasks that were unassigned
 
 ***
 
-# Meeting #9: March 12, 2023
+# Meeting #10: March 12, 2023
 ## Mode of Meeting
 Discord
 
