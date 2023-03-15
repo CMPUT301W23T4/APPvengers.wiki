@@ -38,6 +38,7 @@
 ## Charvi
 * Created database manager which helps in adding users to the database and retrieving the users when needed
 * Contributed to the storyboard sequences 
+* Contributed to UML Diagram
 * Managed the GitHub Wiki
 
 
