@@ -202,3 +202,37 @@ Discord
 - Update the UML diagram
 - Work on database
 - Don't go beyond the halfway checkpoint tasks
+
+***
+
+# Meeting #11: March 15, 2023
+## Mode of Meeting
+In-Person
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Charvi Dhamija
+- [x] Derek Frevel
+- [x] Leo Xie
+
+## Takeaways
+- Halfway checkpoint Demo
+- Missing Notes
+
+***
+
+# Meeting #12: March 22, 2023
+## Mode of Meeting
+In-Person
+
+## Attendance
+- [x] Akash Sharma
+- [x] Ba Thien Huynh
+- [x] Derek Frevel
+- [x] Leo Xie
+
+## Takeaways
+- Charvi Dhamija Dropped
+- Discussed redistributing Charvi's assigned work
+- Discussed Database integration
