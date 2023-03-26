@@ -251,7 +251,7 @@ Discord
 |Who            |   What  	        |  
 |:-------------:|:---------------------:|
 |Akash 	        | Finish User profile | 
-|Thien	        | Start on User search | 
+|Thien	        | Start on User search and help Finish database | 
 |Derek          | Finish Scannable code Listview |  
-|Leo	        | Finish database |
+|Leo	        | Finish database Finish Location|
 |Anyone | Start Ranking? |
