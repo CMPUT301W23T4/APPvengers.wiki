@@ -236,3 +236,22 @@ In-Person
 - Charvi Dhamija Dropped
 - Discussed redistributing Charvi's assigned work
 - Discussed Database integration
+
+***
+
+# Meeting #13: March 26, 2023
+## Mode of Meeting
+Discord
+
+## Attendance
+- [x] Ba Thien Huynh
+- [x] Derek Frevel
+
+## Takeaways
+|Who            |   What  	        |  
+|:-------------:|:---------------------:|
+|Akash 	        | Finish User profile | 
+|Thien	        | Start on User search | 
+|Derek          | Finish Scannable code Listview |  
+|Leo	        | Finish database |
+|Anyone | Start Ranking? |
