@@ -55,5 +55,17 @@
 * Prioritize the test cases
 * Prioritize the database
 
+# **March 22, 2023**
+## **General Feedback** 
+* Have to present the final app demo in the final lab week and complete all the user stories by the deadline. 
+* Since there are only four members left the decision was made to not dissolve the team but rather complete whatever we can by the deadline. 
+
+
+# **March 29, 2023**
+## **General Feedback** 
+* Prioritize and complete both the test cases and database.
+* Work on the demo presentation before the deadline as the due date is approaching and only a week left to work on it. 
+* Received feedback from Project Part 3. 
+* Try to get as much work done as possible and make sure all user stories is implemented.
 ***
 
