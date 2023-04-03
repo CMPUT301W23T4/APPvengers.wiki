@@ -1,3 +1,9 @@
+# Project Part 4: Story Board Screen Descriptions
+
+
+# Project Part 4: Story Board Sequences
+![UI Diagram](https://user-images.githubusercontent.com/116331877/229647987-6c55e440-9980-4108-9c06-fffb6489ad0c.jpg)
+
 # Project Part 3: Story Board Screen Descriptions
 <img width="1115" alt="Screen Shot 2023-03-13 at 2 07 09 PM" src="https://user-images.githubusercontent.com/64134506/224820188-06f68bd5-2f3c-4de6-8681-d3e1abdafd95.png">
 
