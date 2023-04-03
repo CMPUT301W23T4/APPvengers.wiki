@@ -69,7 +69,11 @@
 
 
 ## Akash
-* 
+* Fully implemented the Home and Settings Screen
+* Updated and fully implemented the UI Component 
+* Updated the Storyboard Sequences and User Interface Mockups 
+* Partially implemented the Listview for viewing the list of Leaderboards
+* Managed the Github Wiki
 
 ## Derek
 * Started Intent/UI test
