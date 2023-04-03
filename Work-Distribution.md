@@ -84,7 +84,14 @@
 * Connected User Code Statistics View to the database
 
 ## Leo
-* 
+* Fully implemented User profile 
+* Fully implemented User search
+* Fully implemented Database
+* Connected User profile to the Database
+* Connected User search to the Database
+* Connected User profile to home screen 
+* Fully implemented Map location record
+* Cooperate with Derek with Code Listview connect to the Database
 
 ## Thien 
 * 
