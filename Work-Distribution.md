@@ -1,11 +1,13 @@
 # Project Part 2
+
+
 ## Akash
 * Defined the UI design
 * Contributed to the UI Storyboard
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
 ## Charvi
-* Defined the major dialogs for the UI design
+* Defined the major dialogues for the UI design
 * Contributed to the UI design
 * Contributed to project task planning
 * Remotely and in person communicated strongly with the team
@@ -25,9 +27,8 @@
 * Remotely and in person communicated strongly with the team
 
 
-
-
 # Project Part 3
+
 
 ## Akash
 * Implemented the Home and Settings Screen
@@ -38,11 +39,10 @@
 
 ## Charvi
 * Created database manager which helps in adding users to the database and retrieving the users when needed
-* Collaborated with Leo for database
+* Collaborated with Leo on the database
 * Contributed to the storyboard sequences by collaborating with Akash
 * Contributed to UML Diagram
 * Managed the GitHub Wiki
-
 
 ## Derek
 * Converted CRC cards from images to table format (reworked some of them as well)
@@ -65,3 +65,22 @@
 * Update the UML diagram 
 
 
+# Project Part 4
+
+
+## Akash
+* 
+
+## Derek
+* Started Intent/UI test
+* Updated/created new unit tests for various model classes
+* Fully implemented User Code Listview
+* Connected User Code Listview to the database
+* Fully implemented User Code Statistics View
+* Connected User Code Statistics View to the database
+
+## Leo
+* 
+
+## Thien 
+* 
