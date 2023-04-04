@@ -1,4 +1,12 @@
 # Project Part 4: Story Board Screen Descriptions
+![image](https://user-images.githubusercontent.com/116331877/229858195-9da67177-9f73-4d5d-bb15-059fce6e9dea.png)
+![image](https://user-images.githubusercontent.com/116331877/229858412-bcbef3f0-5af9-4956-9305-f7628e13f302.png)
+![image](https://user-images.githubusercontent.com/116331877/229858599-eac4c535-d20b-4a4f-ba59-ab24dfc05657.png)
+![image](https://user-images.githubusercontent.com/116331877/229858685-0f43dce7-366e-443e-84a1-348e7b1b9836.png)
+![image](https://user-images.githubusercontent.com/116331877/229858783-4272100d-1b41-4884-b892-ac03acb1b7dc.png)
+![image](https://user-images.githubusercontent.com/116331877/229858868-dd50e8fe-4c06-41fe-a759-cc43ea98739f.png)
+![image](https://user-images.githubusercontent.com/116331877/229858955-818961cb-bcea-4648-b2ba-80a417000c30.png)
+![image](https://user-images.githubusercontent.com/116331877/229859041-d66d277a-cf79-4427-9447-b94b79f1e2b6.png)
 
 
 # Project Part 4: Story Board Sequences
