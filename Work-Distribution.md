@@ -94,4 +94,8 @@
 * Cooperate with Derek with Code Listview connect to the Database
 
 ## Thien 
-* 
+* Fully implemented scannable code class
+* Update database class with any involvement in scannable codes 
+* Update the UML diagram 
+* fully implemented stages which save scanned QR codes of the users into the database (fix some errors from part 3)
+
